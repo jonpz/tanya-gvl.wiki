@@ -1,1 +1,0 @@
-All rights reserved for everyone everywhere all the time.
