@@ -1,3 +1,3 @@
-> *"It is no measure of health to well adjusted to a profoundly sick society."*
+> *"It is no measure of health to be well adjusted to a profoundly sick society."*
 >
 > -- Jiddu Krishnamurti
