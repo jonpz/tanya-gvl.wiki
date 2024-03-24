@@ -1,6 +1,7 @@
 ## Useful links
 
 [https://github.com/area17/awesome-twill?tab=readme-ov-file](https://github.com/area17/awesome-twill?tab=readme-ov-file)
+[https://blade-ui-kit.com/docs/0.x/introduction](https://blade-ui-kit.com/docs/0.x/introduction)
 
 ## Dev log
 
@@ -56,3 +57,7 @@ Just to document next steps, this is my rough roadmap:
 4. Initial Launch (ETA TBD)
 5. More dev
 6. Get fancy and make all this a package :)
+
+### 2024-03-23
+
+Got the changes done for TALL stack and have merged the restart branch into main. That's it no more restarting. Installed Blade UI Kit to make my life easier (docs linked at top). On to the theme!
